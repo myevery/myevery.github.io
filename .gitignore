@@ -33,3 +33,10 @@ Temporary Items
 
 # debug file
 _site
+
+# Ruby / Bundler (local Jekyll preview)
+.bundle
+vendor
+Gemfile.lock
+.jekyll-cache
+.jekyll-metadata
